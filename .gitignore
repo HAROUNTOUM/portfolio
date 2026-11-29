@@ -1,0 +1,18 @@
+# Local secrets & env
+.env
+.env.*
+
+# Python & dev tools
+__pycache__/
+*.pyc
+.pytest_cache/
+server.py
+haystack_pipeline.py
+
+# Backups & local agent artifacts
+*.bak-*
+.patch-backup/
+.claude/
+
+# Backend (tracked in separate repository: HAROUNTOUM/alim-cv-bot)
+cv-bot/
