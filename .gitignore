@@ -16,3 +16,4 @@ haystack_pipeline.py
 
 # Backend (tracked in separate repository: HAROUNTOUM/alim-cv-bot)
 cv-bot/
+.vercel
